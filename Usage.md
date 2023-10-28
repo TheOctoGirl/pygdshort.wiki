@@ -12,7 +12,7 @@ from pygdshort import link
 
 short_url = link.shorten(long_url = "https://example.com", custom_short_url = "example")
 ```
-When `link.shorten()` is run it will return the shortened URL in a string
+When `link.shorten()` is run it will return the shortened URL in a string.
 
 ## Expanding URLs
 
